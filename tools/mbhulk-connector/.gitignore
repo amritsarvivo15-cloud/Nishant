@@ -1,0 +1,31 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# MBHulk local connector — never commit session or debug captures
+tools/mbhulk-connector/.auth/
+tools/mbhulk-connector/.profile/
+tools/mbhulk-connector/.playwright-profile/
+**/*.storage-state.json
+artifacts/mbhulk-debug/

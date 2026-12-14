@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# MBHulk local connector — never commit session or debug captures
+tools/mbhulk-connector/.auth/
+tools/mbhulk-connector/.profile/
+tools/mbhulk-connector/.playwright-profile/
+**/*.storage-state.json
+artifacts/mbhulk-debug/
+tools/mbhulk-connector/artifacts/
